@@ -1,1 +1,1 @@
-Refer to README.txt for any information / updates regarding this project. 
+Refer to README.md for any information / updates regarding this project. 
